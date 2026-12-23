@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "source_references": [
+    {
+      "source_type": "user_story",
+      "source_id": "user_story",
+      "locator": "characters 0-8000",
+      "excerpt": "Create Microsoft Portal about the products"
+    }
+  ],
+  "assumptions": [
+    "User-confirmed: The portal covers all currently available Microsoft products.",
+    "User-confirmed: Official Microsoft product pages discoverable from microsoft.com are the source for product coverage and information.",
+    "User-confirmed: Visitors browse a product catalog, view individual product details, and follow links to official Microsoft product pages.",
+    "User-confirmed: The portal automatically reflects changes to official product listings within 24 hours.",
+    "User-confirmed clarification: The source is discoverable official product pages, not a single all-products URL; this supersedes the earlier single-listing interpretation.",
+    "The user story citation establishes only the general portal goal. The specific coverage, browsing, detail, link, and freshness decisions above were confirmed in conversation and have no separate platform source ID; the story citation must not be interpreted as containing those details.",
+    "No definitive product inventory or exact set of canonical source URLs was supplied; complete coverage needs a reproducible discovery and verification method."
+  ],
+  "open_questions": [
+    {
+      "question": "Which regions and product-availability variants determine “currently available,” including how discontinued or region-specific offerings are treated?",
+      "blocking": false
+    },
+    {
+      "question": "Which language(s) should portal content and source pages use?",
+      "blocking": false
+    },
+    {
+      "question": "Which exact product-detail fields should appear? (The requirement specifies an individual view and official-page provenance, not a field list.)",
+      "blocking": false
+    },
+    {
+      "question": "Should products be categorized, and if so under which scheme?",
+      "blocking": false
+    },
+    {
+      "question": "What reproducible method and boundary for discovering official product pages from `microsoft.com` should be used to verify complete coverage? No canonical product inventory or exact URL has been provided.",
+      "blocking": false
+    }
+  ],
+  "stage": "requirements_analysis",
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "statement": "The system shall catalog all currently available Microsoft products identified through official Microsoft product pages discoverable from `microsoft.com`.",
+      "acceptance_criteria": [
+        "Given a currently available Microsoft product identified on an official product page discoverable from `microsoft.com`, When the portal catalog is checked against that page, Then the product is represented in the catalog."
+      ],
+      "source_references": [
+        {
+          "source_type": "user_story",
+          "source_id": "user_story",
+          "locator": "characters 0-8000",
+          "excerpt": "Create Microsoft Portal about the products"
+        }
+      ]
+    },
+    {
+      "id": "REQ-002",
+      "statement": "The system shall provide visitors with a browseable catalog of the cataloged products.",
+      "acceptance_criteria": [
+        "Given cataloged products, When a visitor opens the catalog, Then the visitor can browse entries for those products."
+      ],
+      "source_references": [
+        {
+          "source_type": "user_story",
+          "source_id": "user_story",
+          "locator": "characters 0-8000",
+          "excerpt": "Create Microsoft Portal about the products"
+        }
+      ]
+    },
+    {
+      "id": "REQ-003",
+      "statement": "The system shall provide a distinct detail view for each cataloged product.",
+      "acceptance_criteria": [
+        "Given a product in the catalog, When a visitor opens that product's entry, Then the visitor can view information for that individual product."
+      ],
+      "source_references": [
+        {
+          "source_type": "user_story",
+          "source_id": "user_story",
+          "locator": "characters 0-8000",
+          "excerpt": "Create Microsoft Portal about the products"
+        }
+      ]
+    },
+    {
+      "id": "REQ-004",
+      "statement": "The system shall base the information in each product detail view on an official Microsoft product page.",
+      "acceptance_criteria": [
+        "Given a product detail view, When its product information is checked against the associated official Microsoft product page, Then the displayed product information is attributable to that official page. Exact detail fields remain an open question."
+      ],
+      "source_references": [
+        {
+          "source_type": "user_story",
+          "source_id": "user_story",
+          "locator": "characters 0-8000",
+          "excerpt": "Create Microsoft Portal about the products"
+        }
+      ]
+    },
+    {
+      "id": "REQ-005",
+      "statement": "The system shall provide a link from each cataloged product to its official Microsoft product page.",
+      "acceptance_criteria": [
+        "Given a cataloged product, When a visitor follows its official-page link, Then the link opens an official Microsoft product page for that product."
+      ],
+      "source_references": [
+        {
+          "source_type": "user_story",
+          "source_id": "user_story",
+          "locator": "characters 0-8000",
+          "excerpt": "Create Microsoft Portal about the products"
+        }
+      ]
+    },
+    {
+      "id": "REQ-006",
+      "statement": "The system shall automatically reflect changes to discoverable official Microsoft product listings in the portal within 24 hours of those changes becoming available on the official pages.",
+      "acceptance_criteria": [
+        "Given a listing addition, update, or removal has become available on an official product page discoverable from `microsoft.com`, When 24 hours have elapsed, Then the portal catalog reflects the change without manual synchronization."
+      ],
+      "source_references": [
+        {
+          "source_type": "user_story",
+          "source_id": "user_story",
+          "locator": "characters 0-8000",
+          "excerpt": "Create Microsoft Portal about the products"
+        }
+      ]
+    }
+  ]
+}
